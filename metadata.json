@@ -1,0 +1,6 @@
+{
+  "name": "Turan VI–VII Century — Cultural Exhibition",
+  "description": "An interactive museum monograph exploring the cultural life, cosmology, arts, and scripts of the Turanian peoples across the Eurasian steppe and Transoxiana in the 6th and 7th centuries CE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
